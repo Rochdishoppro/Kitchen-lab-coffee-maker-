@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitchen Lab - المساعد الذكي لكل سيدة في المطبخ</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Kitchen Lab - المساعد الذكي لكل سيدة في المطبخ. وفري الوقت والمجهود واستمتعي بتحضير أشهى الأطباق بسرعة وسهولة.">
+    <meta name="keywords" content="Kitchen Lab, مطبخ, أدوات مطبخ, منتجات منزلية, تسوق مغربي">
+    <link rel="canonical" href="https://kitchenlab.ma">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kitchenlab.ma">
+    <meta property="og:title" content="Kitchen Lab - المساعد الذكي لكل سيدة في المطبخ">
+    <meta property="og:description" content="Kitchen Lab - المساعد الذكي لكل سيدة في المطبخ. وفري الوقت والمجهود واستمتعي بتحضير أشهى الأطباق بسرعة وسهولة.">
+    <meta property="og:image" content="https://i.ibb.co/bRvNPXd6/IMG-20260801-WA0013.webp">
+    
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Kitchen Lab",
+      "image": "https://i.ibb.co/bRvNPXd6/IMG-20260801-WA0013.webp",
+      "description": "المساعد الذكي لكل سيدة في المطبخ",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "MAD",
+        "price": "0",
+        "availability": "https://schema.org/InStock"
+      }
+    }
+    </script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-black: #000000;
+            --primary-gold: #D4AF37;
+            --secondary-gold: #FFD700;
+            --white: #FFFFFF;
+            --light-gray: #f8f9fa;
+            --dark-gray: #333333;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            direction: rtl;
+            background-color: var(--white);
+            color: var(--dark-gray);
+            overflow-x: hidden;
+        }
+
+        /* Smooth Scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7));
+            z-index: 1;
+        }
+
+        .hero-image {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: 0;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            color: var(--white);
+            max-width: 800px;
+            padding: 20px;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: var(--white);
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            color: var(--white);
+            opacity: 0.9;
+        }
+
+        .hero-description {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            color: var(--white);
+            line-height: 1.6;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 15px 30px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: linear-gradient(45deg, var(--primary-gold), var(--secondary-gold));
+            color: var(--white);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid var(--white);
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+
+        .btn-primary:hover {
+            background: linear-gradient(45deg, var(--secondary-gold), var(--primary-gold));
+        }
+
+        .btn-secondary:hover {
+            background: var(--white);
+            color: var(--primary-black);
+        }
+
+        /* Floating WhatsApp Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            width: 60px;
+            height: 60px;
+            background-color: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 1000;
+            animation: bounce 2s infinite;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+        }
+
+        .whatsapp-icon {
+            width: 30px;
+            height: 30px;
+            fill: white;
+        }
+
+        .whatsapp-tooltip {
+            position: absolute;
+            top: -40px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: var(--primary-black);
+            color: var(--white);
+            padding: 8px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+            white-space: nowrap;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .whatsapp-float:hover .whatsapp-tooltip {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* Section Styles */
+        section {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: var(--primary-black);
+            margin-bottom: 60px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(to right, var(--primary-gold), var(--secondary-gold));
+            border-radius: 2px;
+        }
+
+        /* About Section */
+        .about-section {
+            background: linear-gradient(135deg, var(--light-gray), var(--white));
+        }
+
+        .about-content {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .feature-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--primary-gold);
+            margin-bottom: 15px;
+        }
+
+        .feature-title {
+            font-size: 1.3rem;
+            color: var(--primary-black);
+            margin-bottom: 10px;
+        }
+
+        .feature-desc {
+            color: var(--dark-gray);
+            line-height: 1.6;
+        }
+
+        /* Full Width Image */
+        .full-width-image {
+            width: 100%;
+            max-width: 1200px;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin: 40px auto;
+            display: block;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+
+        /* Why Choose Section */
+        .why-choose {
+            background: linear-gradient(135deg, var(--white), var(--light-gray));
+        }
+
+        .reasons-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .reason-item {
+            background: var(--white);
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+
+        .reason-item:hover {
+            transform: scale(1.05);
+        }
+
+        .reason-icon {
+            font-size: 2rem;
+            color: var(--primary-gold);
+            margin-bottom: 15px;
+        }
+
+        .reason-text {
+            font-size: 1.1rem;
+            color: var(--dark-gray);
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background: linear-gradient(135deg, var(--primary-black), #1a1a1a);
+            color: var(--white);
+        }
+
+        .testimonials .section-title {
+            color: var(--white);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            background: rgba(255,255,255,0.1);
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .stars {
+            color: var(--secondary-gold);
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--secondary-gold);
+        }
+
+        /* Gallery */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 10px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            height: 200px;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        /* Benefits */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .benefit-card {
+            background: linear-gradient(135deg, var(--primary-gold), var(--secondary-gold));
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            color: var(--white);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+        }
+
+        .benefit-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .benefit-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        /* FAQ */
+        .faq-item {
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            background: var(--light-gray);
+            padding: 20px;
+            cursor: pointer;
+            font-weight: 600;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-answer {
+            padding: 20px;
+            background: var(--white);
+            display: none;
+        }
+
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+
+        /* Final CTA */
+        .final-cta {
+            background: linear-gradient(135deg, var(--primary-black), #1a1a1a);
+            text-align: center;
+            color: var(--white);
+            padding: 80px 20px !important;
+        }
+
+        .final-cta h2 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            color: var(--white);
+        }
+
+        .final-cta p {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+
+        .btn-whatsapp {
+            background: linear-gradient(45deg, #25D366, #128C7E);
+            color: var(--white);
+            padding: 20px 40px;
+            font-size: 1.3rem;
+        }
+
+        .btn-whatsapp:hover {
+            background: linear-gradient(45deg, #128C7E, #25D366);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary-black);
+            color: var(--white);
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateY(0);
+            }
+            40% {
+                transform: translateY(-20px);
+            }
+            60% {
+                transform: translateY(-10px);
+            }
+        }
+
+        /* Lightbox */
+        .lightbox {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.9);
+            animation: fadeIn 0.3s;
+        }
+
+        .lightbox-content {
+            margin: auto;
+            display: block;
+            max-width: 90%;
+            max-height: 90%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            animation: zoom 0.3s;
+        }
+
+        .close-lightbox {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            z-index: 2001;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes zoom {
+            from { transform: translate(-50%, -50%) scale(0.8); }
+            to { transform: translate(-50%, -50%) scale(1); }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.2rem;
+            }
+            
+            .hero-description {
+                font-size: 1rem;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .whatsapp-float {
+                width: 50px;
+                height: 50px;
+                bottom: 20px;
+                left: 20px;
+            }
+            
+            .whatsapp-icon {
+                width: 25px;
+                height: 25px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 2rem;
+            }
+            
+            .section {
+                padding: 60px 15px;
+            }
+            
+            .gallery-item {
+                height: 150px;
+            }
+        }
+
+        /* Scroll Reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 0.6s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <img src="https://i.ibb.co/bRvNPXd6/IMG-20260801-WA0013.webp" alt="Kitchen Lab - المساعد الذكي في المطبخ" class="hero-image">
+        <div class="hero-content">
+            <h1 class="hero-title">🔥 Kitchen Lab</h1>
+            <h2 class="hero-subtitle">المساعد الذكي لكل سيدة في المطبخ</h2>
+            <p class="hero-description">وفري الوقت والمجهود واستمتعي بتحضير أشهى الأطباق بسرعة وسهولة بفضل Kitchen Lab، الحل العملي الذي يجعل الطبخ أكثر متعة وتنظيماً.</p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary" onclick="scrollToWhatsApp()">اطلب الآن</button>
+                <a href="https://wa.me/212752515184?text=السلام عليكم، أريد طلب منتج Kitchen Lab." target="_blank" class="btn btn-secondary">تواصل عبر واتساب</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Width Image Section -->
+    <img src="https://i.ibb.co/CpmLVKxG/IMG-20260801-WA0014.webp" alt="Kitchen Lab منتج عملي وعصري" class="full-width-image reveal">
+
+    <!-- About Section -->
+    <section class="about-section reveal">
+        <h2 class="section-title">حول المنتج</h2>
+        <div class="about-content">
+            <p>Kitchen Lab هو الحل الذكي لكل سيدة تبحث عن الراحة والجودة في المطبخ. منتج مصمم بعناية ليجعل من الطبخ تجربة ممتعة وسهلة، مع أفضل الخامات والتصاميم العصرية التي تساعدك على تنظيم المطبخ وتوفير الوقت أثناء تحضير الأطباق.</p>
+            
+            <div class="features-grid">
+                <div class="feature-card reveal">
+                    <div class="feature-icon">📋</div>
+                    <h3 class="feature-title">تنظيم المطبخ</h3>
+                    <p class="feature-desc">تصميم يساعدك على تنظيم أدوات المطبخ وتخزينها بسهولة</p>
+                </div>
+                
+                <div class="feature-card reveal">
+                    <div class="feature-icon">⏱️</div>
+                    <h3 class="feature-title">توفير الوقت</h3>
+                    <p class="feature-desc">تسهيلات تجعل من تحضير الطعام أسرع وأكثر كفاءة</p>
+                </div>
+                
+                <div class="feature-card reveal">
+                    <div class="feature-icon">🧽</div>
+                    <h3 class="feature-title">سهولة التنظيف</h3>
+                    <p class="feature-desc">خامات مقاومة للدهون وسهلة التنظيف</p>
+                </div>
+                
+                <div class="feature-card reveal">
+                    <div class="feature-icon">💎</div>
+                    <h3 class="feature-title">جودة عالية</h3>
+                    <p class="feature-desc">مصنوع من مواد عالية الجودة تضمن الاستخدام الطويل</p>
+                </div>
+                
+                <div class="feature-card reveal">
+                    <div class="feature-icon">🎨</div>
+                    <h3 class="feature-title">تصميم أنيق</h3>
+                    <p class="feature-desc">مظهر جمالي يتناسب مع جميع أنواع المطابخ</p>
+                </div>
+                
+                <div class="feature-card reveal">
+                    <div class="feature-icon">🏠</div>
+             
